@@ -24,6 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
           </div>
 
           <div className="hidden lg:flex items-center gap-6 xl:gap-8 font-medium text-slate-700 text-sm whitespace-nowrap">
+            <a href="#noc-services" className="hover:text-cyan-600 transition-colors">NOC Services</a>
             <a href="#services" className="hover:text-cyan-600 transition-colors">Services</a>
             <a href="#puf-specs" className="hover:text-cyan-600 transition-colors">PUF Specifications</a>
             <a href="#process" className="hover:text-cyan-600 transition-colors">Construction Process</a>
@@ -54,6 +55,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenQuote }) => {
 
       {isMenuOpen && (
         <div className="lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
+          <a href="#noc-services" onClick={() => setIsMenuOpen(false)} className="block py-2 text-slate-700 font-medium hover:text-cyan-600">NOC Services</a>
           <a href="#services" onClick={() => setIsMenuOpen(false)} className="block py-2 text-slate-700 font-medium hover:text-cyan-600">Services</a>
           <a href="#puf-specs" onClick={() => setIsMenuOpen(false)} className="block py-2 text-slate-700 font-medium hover:text-cyan-600">PUF Specs</a>
           <a href="#process" onClick={() => setIsMenuOpen(false)} className="block py-2 text-slate-700 font-medium hover:text-cyan-600">Construction Process</a>

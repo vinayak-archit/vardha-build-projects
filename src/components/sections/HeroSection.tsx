@@ -73,21 +73,21 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenQuote }) => {
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs sm:text-sm font-medium">
               <Zap className="w-4 h-4 text-cyan-400" />
-              <span>Premier Govt NOC Liaison & PUF Kiosk Manufacturers</span>
+              <span>Premier PUF Panel & Modular Construction</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
-              <span className="bg-gradient-to-r from-cyan-400 via-sky-300 to-blue-400 bg-clip-text text-transparent">NOC Services</span> & Modular Construction
+              <span className="bg-gradient-to-r from-cyan-400 via-sky-300 to-blue-400 bg-clip-text text-transparent">Modular Construction</span> Solutions
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              Streamlining statutory compliance for National Highways, Fuel Stations, and Warehouses alongside high-speed manufacturing of insulated <strong>PUF Panel Kiosks, Cold Storage & Happpy Shops</strong>.
+              High-speed manufacturing of durable insulated <strong>PUF Panel Kiosks, Cold Storage, Retail Stores & Happy Shops</strong>, built for dependable on-site performance.
             </p>
 
             <div className="pt-2 flex flex-wrap justify-center lg:justify-start gap-4 text-xs sm:text-sm">
               <div className="flex items-center gap-2 bg-slate-800/80 backdrop-blur border border-slate-700/60 px-3.5 py-2 rounded-lg">
                 <CheckCircle2 className="w-4 h-4 text-cyan-400" />
-                <span>100% Highway & Forest Approvals</span>
+                <span>Custom Engineered Structures</span>
               </div>
               <div className="flex items-center gap-2 bg-slate-800/80 backdrop-blur border border-slate-700/60 px-3.5 py-2 rounded-lg">
                 <Award className="w-4 h-4 text-cyan-400" />
@@ -108,7 +108,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenQuote }) => {
                 <ArrowRight className="w-5 h-5" />
               </button>
               <a
-                href="https://wa.me/918950000415?text=Hello%20Vardha%20Build%20Projects,%20I%20want%20to%20inquire%20about%20your%20services."
+                href="https://wa.me/918950000415?text=Hello%20Vardha%20Build%20Projects,%20I%20want%20to%20inquire%20about%20your%20modular%20construction%20and%20PUF%20panel%20solutions."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold px-6 py-4 rounded-xl transition-all flex items-center justify-center gap-2 text-base"
@@ -155,8 +155,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenQuote }) => {
               <div className="mt-6 p-4 rounded-xl bg-cyan-950/40 border border-cyan-800/40 flex items-start gap-3">
                 <ShieldCheck className="w-6 h-6 text-cyan-400 flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="text-sm font-semibold text-cyan-200">Statutory NOC & Build Combo</h4>
-                  <p className="text-xs text-slate-300 mt-0.5">We manage the NHAI, DM & Forest PESO together with full setup for hassle-free execution.</p>
+                  <h4 className="text-sm font-semibold text-cyan-200">Turnkey Modular Delivery</h4>
+                  <p className="text-xs text-slate-300 mt-0.5">Precision fabrication, efficient site installation, and durable finishes for long-term use.</p>
                 </div>
               </div>
             </div>

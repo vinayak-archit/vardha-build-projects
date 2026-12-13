@@ -14,6 +14,7 @@ import { ProjectHighlight } from '@/components/sections/ProjectHighlight';
 import { ContactSection } from '@/components/sections/ContactSection';
 import { QuoteModal } from '@/components/modals/QuoteModal';
 import { ScrollRevealSection } from '@/components/common/ScrollRevealSection';
+import { NocServicesSection } from '@/components/sections/NocServicesSection';
 
 export default function Home() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -35,6 +36,8 @@ export default function Home() {
       <Navbar onOpenQuote={() => openQuoteModal()} />
 
       <main className="overflow-hidden">
+        <NocServicesSection onOpenQuote={(serviceName) => openQuoteModal(serviceName)} />
+
         <HeroSection onOpenQuote={() => openQuoteModal()} />
 
         <ScrollRevealSection className="bg-slate-50 py-16 sm:py-20" delay={120}>
