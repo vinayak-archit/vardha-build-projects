@@ -14,10 +14,10 @@ export const ProjectHighlight: React.FC<ProjectHighlightProps> = ({ onOpenQuote 
           <div className="lg:col-span-5 space-y-6">
             <span className="text-cyan-400 font-bold text-xs uppercase tracking-widest block">Client Highlight</span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-              Branding & PUF Store Setup for SAFAL KISAN BAZAR
+              Modular Retail Store Fabrication & Branding
             </h2>
             <p className="text-slate-300 text-sm leading-relaxed">
-              Complete manufacturing, structural assembly, thermal roofing, and full front-to-back retail branding executed by Vardha Build Projects.
+              Complete manufacturing, structural assembly, thermal roofing, and front-to-back retail branding executed by Vardha Build Projects.
             </p>
 
             <div className="space-y-3 pt-2">
@@ -27,7 +27,7 @@ export const ProjectHighlight: React.FC<ProjectHighlightProps> = ({ onOpenQuote 
               </div>
               <div className="flex items-start gap-3 text-xs sm:text-sm text-slate-200">
                 <CheckCircle2 className="w-5 h-5 text-cyan-400 flex-shrink-0" />
-                <span>Insulated PUF structure ensuring optimal seed & fertilizer chemical protection</span>
+                <span>Insulated PUF structure with dependable thermal protection</span>
               </div>
               <div className="flex items-start gap-3 text-xs sm:text-sm text-slate-200">
                 <CheckCircle2 className="w-5 h-5 text-cyan-400 flex-shrink-0" />
@@ -44,18 +44,18 @@ export const ProjectHighlight: React.FC<ProjectHighlightProps> = ({ onOpenQuote 
           <div className="lg:col-span-7">
             <div className="bg-gradient-to-r from-emerald-900/40 via-slate-800 to-slate-900 p-8 rounded-3xl border border-slate-700 shadow-2xl relative">
               <div className="bg-emerald-600 text-white text-xs font-black px-4 py-1.5 rounded-md inline-block mb-4 uppercase tracking-wider">
-                SAFAL KISAN BAZAR - Finished Execution
+                Project - Finished Execution
               </div>
 
               <div className="bg-emerald-800 border-2 border-emerald-600 rounded-xl p-6 text-center mb-6 shadow-inner">
-                <span className="text-yellow-300 font-extrabold text-2xl sm:text-3xl block">सफल किसान बाजार</span>
-                <span className="text-emerald-100 text-xs sm:text-sm block mt-1">बीज | खाद | कीटनाशक | कृषि समाधान</span>
+                <span className="text-yellow-300 font-extrabold text-2xl sm:text-3xl block">Modular Retail Store</span>
+                <span className="text-emerald-100 text-xs sm:text-sm block mt-1">Fabrication | Branding | Setup</span>
               </div>
 
               <div className="grid grid-cols-2 gap-4 text-xs text-slate-300">
                 <div className="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
                   <span className="text-slate-400 block text-[10px]">Location Type</span>
-                  <span className="font-bold text-white">Agri-Hub Retail Outlet</span>
+                  <span className="font-bold text-white">Modular Retail Outlet</span>
                 </div>
                 <div className="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
                   <span className="text-slate-400 block text-[10px]">Scope</span>

@@ -37,7 +37,7 @@ export const servicesData: ServiceItem[] = [
     cat: "puf",
     title: "Industrial & Cold Storage Structures",
     icon: <Layers className="w-6 h-6 text-blue-600" />,
-    desc: "Heavy-duty modular building solutions for warehouses, agri-trading hubs (e.g. Safal Kisan Bazar), and cold chain storage enclosures."
+    desc: "Heavy-duty modular building solutions for warehouses, agri-trading hubs, and cold chain storage enclosures."
   },
   {
     cat: "branding",
