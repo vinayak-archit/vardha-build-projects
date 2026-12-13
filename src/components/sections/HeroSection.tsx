@@ -17,6 +17,7 @@ const HERO_IMAGES = [
 
 export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenQuote }) => {
   const [activeImage, setActiveImage] = useState(0);
+  const basePath = process.env.NODE_ENV === 'production' ? '/vardha-build-projects' : '';
 
   useEffect(() => {
     const interval = window.setInterval(() => {
@@ -32,7 +33,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenQuote }) => {
         {HERO_IMAGES.map((image, index) => (
           <img
             key={image}
-            src={image}
+            src={`${basePath}${image}`}
             alt=""
             className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
               activeImage === index ? 'opacity-100' : 'opacity-0'
