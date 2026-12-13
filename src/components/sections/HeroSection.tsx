@@ -1,18 +1,71 @@
-import React from 'react';
+'use client';
+
+import React, { useEffect, useState } from 'react';
 import { Zap, CheckCircle2, Award, Clock, ArrowRight, MessageSquare, Factory, ShieldCheck } from 'lucide-react';
 
 interface HeroSectionProps {
   onOpenQuote: () => void;
 }
 
+const HERO_IMAGES = [
+  '/images/TopSectionImg1.png',
+  '/images/TopSectionImg2.png',
+  '/images/TopSectionImg3.jpg',
+  '/images/TopSectionImg4.jpg',
+  '/images/TopSectionImg5.jpg',
+];
+
 export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenQuote }) => {
+  const [activeImage, setActiveImage] = useState(0);
+
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      setActiveImage((current) => (current + 1) % HERO_IMAGES.length);
+    }, 5000);
+
+    return () => window.clearInterval(interval);
+  }, []);
+
   return (
     <section className="reveal-up relative bg-slate-900 text-white overflow-hidden py-16 sm:py-24 lg:py-28">
-      <div className="absolute inset-0 opacity-20 pointer-events-none">
+      <div className="absolute inset-0 z-0" aria-hidden="true">
+        {HERO_IMAGES.map((image, index) => (
+          <img
+            key={image}
+            src={image}
+            alt=""
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
+              activeImage === index ? 'opacity-100' : 'opacity-0'
+            }`}
+          />
+        ))}
+      </div>
+
+      <div className="absolute inset-0 z-[1] bg-slate-950/35" />
+      <div className="absolute inset-0 z-[1] bg-gradient-to-r from-slate-950/55 via-slate-950/25 to-cyan-950/10" />
+
+      <div className="absolute inset-0 opacity-10 pointer-events-none z-[2]">
         <svg className="float-slow w-full h-full" viewBox="0 0 1000 1000" preserveAspectRatio="none">
           <polygon points="0,0 600,0 300,1000 0,1000" fill="#0284c7" />
           <polygon points="600,0 1000,0 1000,700 300,1000" fill="#1e3a8a" />
         </svg>
+      </div>
+
+      <div className="absolute inset-0 z-[3] flex flex-col justify-end items-center pb-6 pointer-events-none">
+        <div className="pointer-events-auto flex items-center gap-2 rounded-full bg-slate-950/40 px-3 py-2 backdrop-blur-sm">
+          {HERO_IMAGES.map((image, index) => (
+            <button
+              key={image}
+              type="button"
+              onClick={() => setActiveImage(index)}
+              aria-label={`Show background image ${index + 1}`}
+              aria-current={activeImage === index}
+              className={`h-2.5 rounded-full transition-all duration-300 ${
+                activeImage === index ? 'w-8 bg-cyan-400' : 'w-2.5 bg-white/55 hover:bg-white'
+              }`}
+            />
+          ))}
+        </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
